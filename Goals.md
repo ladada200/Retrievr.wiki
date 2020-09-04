@@ -1,4 +1,3 @@
-# Goals
 1. Collect CD / Song information
 2. Upload songs either to Postgres DB or S3 Bucket
 3. Stream music tto browser
