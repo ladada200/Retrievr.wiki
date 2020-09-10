@@ -13,7 +13,7 @@ Welcome to the Retrievr; produced and created by Retrievr Labs.
 Here will be posted my solutions and ideas to a very simple project; a streamable CD Library.
 
 #### Who is this for?
-This is designed for those of us with an intermediate skill level in python, javascript, JQuery, Postgres, CSS and HTML.
+This is designed for those of us with an intermediate skill level in Python, Javascript, JQuery, Postgres, Boostrap, CSS and HTML.
 
 #### Are there any packages in here?
 1. Postgresql
